@@ -1,0 +1,6 @@
+{
+  "name": "EcoPuja",
+  "description": "An eco-friendly platform reducing water pollution and protecting aquatic life by recycling temple and household floral waste into sustainable products.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

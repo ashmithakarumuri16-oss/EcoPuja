@@ -1,0 +1,34 @@
+{
+  "entities": {
+    "User": {
+      "title": "User Profile",
+      "description": "User account containing authentication details and role-specific registration fields",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string" },
+        "email": { "type": "string" },
+        "role": { "type": "string", "enum": ["temple", "household", "vendor"] },
+        "name": { "type": "string" },
+        "phone": { "type": "string" },
+        "address": { "type": "string" },
+        "city": { "type": "string" },
+        "state": { "type": "string" },
+        "contactPerson": { "type": "string" },
+        "flowerWastePerDay": { "type": "number" },
+        "flowerWastePerWeek": { "type": "number" },
+        "poojaFrequency": { "type": "string" },
+        "businessType": { "type": "string" },
+        "description": { "type": "string" },
+        "website": { "type": "string" },
+        "createdAt": { "type": "string" }
+      },
+      "required": ["uid", "email", "role", "name"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "User profiles for authenticated temples, households, and vendors"
+    }
+  }
+}
